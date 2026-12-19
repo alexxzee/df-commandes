@@ -5,7 +5,7 @@
 //   node scripts/verifier.js <vérificateur> [arguments]
 // Appelé par npm run arrondi, arrondi:appli, prix, reference, tva,
 // devis-du-jour, reprise, recette, intersession, fusion, anonymat, hook,
-// failles, consigne, recette-b1 et deux-dossiers.
+// failles et consigne.
 
 const fs = require('node:fs');
 const path = require('node:path');
