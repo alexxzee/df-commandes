@@ -29,8 +29,6 @@
     "hook": "node scripts/verifier.js hook",
     "failles": "node scripts/verifier.js failles",
     "consigne": "node scripts/verifier.js consigne",
-    "recette-b1": "node scripts/verifier.js recette-b1",
-    "deux-dossiers": "node scripts/verifier.js deux-dossiers",
     "lint": "eslint .",
     "start:local": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.js"
   },
